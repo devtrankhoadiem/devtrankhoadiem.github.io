@@ -60,7 +60,7 @@ var APPS = [
     ipa:"https://ngthanhdiem.github.io"
   },
     {
-    id:"TikTok Gtok",
+    id:"tikTok-gtok",
     name:"TikTok Gtok",
     sub:"Ecolab Inc",
     desc:"by Dev Tran Khoa Diem",
