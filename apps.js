@@ -68,7 +68,7 @@ var APPS = [
     ver:"v2.2.48",
     img:"tiktok.png",
     tags:["Music","Video","Gtok"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130145902534aaa6/YZ1mDybQ1Css.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130232037044ef7e/cTtL3fJRYal8.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
     {
