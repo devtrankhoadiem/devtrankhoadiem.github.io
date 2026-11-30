@@ -11,7 +11,7 @@ var APPS = [
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130122648409c733/dpOmWrdQjSeS.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
-  {
+    {
     id:"3105",
     name:"3105",
     sub:"Dev Tran Khoa Diem",
@@ -20,18 +20,6 @@ var APPS = [
     ver:"v1.0",
     img:"3105.png",
     tags:["Library","Caches","tmp"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130232037044ef7e/cTtL3fJRYal8.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
-  {
-    id:"TikTok Gtok",
-    name:"TikTok Gtok",
-    sub:"Ecolab Inc",
-    desc:"by Tran Khoa Diem",
-    ios:"iOS 36.0.1",
-    ver:"v1.0",
-    img:"tiktok.png",
-    tags:["TikTok","Ảnh Bìa","Dylib"],
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130145902534aaa6/YZ1mDybQ1Css.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
@@ -72,15 +60,15 @@ var APPS = [
     ipa:"https://ngthanhdiem.github.io"
   },
     {
-    id:"FL Studio Mobile",
-    name:"FL Studio Mobile",
-    sub:"Music, Edit Music, No Key",
-    desc:"FL Studio Mobile Miễn Phí",
+    id:"TikTok Gtok",
+    name:"TikTok Gtok",
+    sub:"Ecolab Inc",
+    desc:"by Tran Khoa Diem",
     ios:"iOS 12.0 – 36.0.1",
     ver:"v2.2.48",
-    img:"flstudio.png",
-    tags:["Music","Edit","No Key"],
-    ota:"itms-services://?action=download-manifest&url=https://ipa.ipasign.cc/manifest/3f93046a66fb.plist",
+    img:"tiktok.png",
+    tags:["Music","Video","Gtok"],
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130145902534aaa6/YZ1mDybQ1Css.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
     {
