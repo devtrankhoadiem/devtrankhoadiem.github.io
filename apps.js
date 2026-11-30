@@ -68,7 +68,7 @@ var APPS = [
     ver:"v2.2.48",
     img:"flstudio.png",
     tags:["Music","Edit","No Key"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130182744447256d/9mgTWLdwQFGD.plist",
+    ota:"itms-services://?action=download-manifest&url=https://ipa.ipasign.cc/manifest/3f93046a66fb.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
     {
