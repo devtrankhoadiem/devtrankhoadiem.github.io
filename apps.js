@@ -168,15 +168,15 @@ var APPS = [
     ipa:"https://ngthanhdiem.github.io"
   },
   {
-    id:"airtroller",
-    name:"AirTroller",
-    sub:"Fake AirPods cho iOS",
-    desc:"Giả lập AirPods trên iPhone: hiện popup kết nối, icon pin, hiệu ứng. Dùng để troll hoặc test.",
-    ios:"iOS 15.0 – 18.x",
+    id:"clan of clash",
+    name:"Clan Of Clash",
+    sub:"Nhiều Vàng, Ngọc",
+    desc:"Tác giả: Bố Là Trần Khoa Điềm.",
+    ios:"iOS 15.0 - 36.0.1",
     ver:"v1.0",
-    img:"airtroller.png",
-    tags:["No Key","Fake AirPods"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130141948842cbf5/rKF3p1ErRP6W.plist",
+    img:"clan.png",
+    tags:["No Key","Mod"],
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130193432606a3e2/YhXrG5wrTLGq.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
