@@ -35,6 +35,18 @@ var APPS = [
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130103506854c0c6/ETS0JCtSTW2C.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
+    {
+    id:"Free Fire Headlook",
+    name:"Free Fire Headlook",
+    sub:"Headshot",
+    desc:"Tác giả iHax.",
+    ios:"iOS 12.0 – 36.0.1",
+    ver:"v1.0",
+    img:"freefire.png",
+    tags:["No Key","iHax","Aim"],
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202611302111596404db3/U8o12Y6kSj28.plist",
+    ipa:"https://ngthanhdiem.github.io"
+  },
   {
     id:"roblox",
     name:"Roblox Delta X",
