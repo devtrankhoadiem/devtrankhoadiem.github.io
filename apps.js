@@ -30,7 +30,7 @@ var APPS = [
     desc:"by Tran Khoa Diem",
     ios:"iOS 36.0.1",
     ver:"v1.0",
-    img:"tiktok.jpg",
+    img:"tiktok.png",
     tags:["TikTok","Ảnh Bìa","Dylib"],
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130145902534aaa6/YZ1mDybQ1Css.plist",
     ipa:"https://ngthanhdiem.github.io"
