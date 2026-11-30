@@ -8,62 +8,77 @@
 <script data-cfasync="false" src="https://bellnewyork.org/14/b2d47018c414871ceb3368fd3d68cebd"></script>
 <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/f4776e436c1342e184268495c7a1c88c"></script>
 <style>
-:root{--bg:#070a10;--panel:#0f141d;--panel2:#151c27;--line:#1f2836;--txt:#eef3fa;--muted:#8a97ab;--green:#1f9d55;--green2:#2fd17a;--tg:#229ed9;--warn:#f5a623;--warnbg:rgba(245,166,35,.09);--glow:rgba(47,209,122,.35)}
+:root{--black:#000;--panel:#0a0a0a;--panel2:#111;--line:#1e1e1e;--line2:#2a2a2a;--txt:#f5f5f5;--muted:#888;--dim:#555;--green2:#2fd17a;--green:#1a9e52;--tg:#229ed9;--warn:#f5a623;--blue:#3b82f6}
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--txt);min-height:100vh;display:flex;flex-direction:column;background-image:radial-gradient(ellipse 90% 55% at 50% -25%,rgba(47,129,247,.14),transparent),radial-gradient(ellipse 70% 45% at 85% 105%,rgba(47,209,122,.1),transparent);background-attachment:fixed}
-.wrap{max-width:600px;margin:0 auto;padding:34px 18px 0;flex:1;width:100%}
-.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'SF Mono',monospace;background:var(--black);color:var(--txt);min-height:100vh;display:flex;flex-direction:column}
+.wrap{max-width:640px;margin:0 auto;padding:32px 16px 0;flex:1;width:100%}
+.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px;padding-bottom:18px;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px}
-.brand-dot{width:9px;height:9px;border-radius:50%;background:var(--green2);box-shadow:0 0 14px var(--green2);animation:pulse 2.2s infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
-.brand-name{font-size:13px;font-weight:700;letter-spacing:1.2px;color:var(--muted)}
-.badge{font-size:10.5px;font-weight:700;padding:5px 11px;border-radius:20px;background:rgba(47,209,122,.1);color:var(--green2);border:1px solid rgba(47,209,122,.28);letter-spacing:.8px}
-.page-title{text-align:center;margin-bottom:8px}
-.page-title h1{font-size:26px;font-weight:800;letter-spacing:-.5px;background:linear-gradient(180deg,#fff 0%,#aebacd 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.page-title p{font-size:13px;color:var(--muted);margin-top:6px}
-.ad-slot{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:20px;text-align:center;color:#4d5a6d;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin:22px 0;min-height:60px;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.warn{display:flex;gap:12px;align-items:flex-start;background:var(--warnbg);border:1px solid rgba(245,166,35,.3);border-radius:15px;padding:15px 16px;margin-bottom:22px}
-.warn svg{width:22px;height:22px;flex-shrink:0;color:var(--warn);margin-top:1px}
-.warn-txt{font-size:12.8px;line-height:1.65;color:#e6d4ae}
+.brand-dot{width:7px;height:7px;background:var(--green2);box-shadow:0 0 10px var(--green2);animation:blink 1.6s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.brand-name{font-size:11.5px;font-weight:700;letter-spacing:2px;color:var(--muted);font-family:'SF Mono',monospace}
+.badge{font-size:9.5px;font-weight:700;padding:4px 10px;background:transparent;color:var(--green2);border:1px solid var(--green2);letter-spacing:1.5px}
+.page-head{margin-bottom:30px}
+.page-head h1{font-size:30px;font-weight:800;letter-spacing:-1px;line-height:1.1;color:#fff;margin-bottom:8px}
+.page-head h1 span{color:var(--green2)}
+.page-head p{font-size:12.5px;color:var(--muted);line-height:1.6;font-family:'SF Mono',monospace;letter-spacing:.3px}
+.ad-slot{background:var(--panel);border:1px solid var(--line);padding:16px;text-align:center;color:var(--dim);font-size:10px;letter-spacing:2px;text-transform:uppercase;margin:20px 0;min-height:52px;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:'SF Mono',monospace}
+.warn{display:flex;gap:11px;align-items:flex-start;background:#0a0805;border:1px solid #3d2e10;padding:14px 15px;margin-bottom:24px}
+.warn svg{width:18px;height:18px;flex-shrink:0;color:var(--warn);margin-top:2px}
+.warn-txt{font-size:11.5px;line-height:1.75;color:#b8a684;font-family:'SF Mono',monospace;letter-spacing:.1px}
 .warn-txt b{color:var(--warn);font-weight:700}
-.grid{display:grid;grid-template-columns:1fr;gap:16px}
-.card{background:linear-gradient(180deg,var(--panel),#0c1119);border:1px solid var(--line);border-radius:18px;padding:20px;position:relative;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.03)}
-.card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--green2),transparent);opacity:.7}
-.card-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
-.card-icon{width:72px;height:72px;border-radius:18px;object-fit:cover;background:var(--panel2);box-shadow:0 8px 20px rgba(0,0,0,.5),0 0 0 1px var(--line);flex-shrink:0}
-.card-info{flex:1;min-width:0}
-.card-info h2{font-size:17px;font-weight:700;letter-spacing:-.3px;margin-bottom:3px;color:#fff}
-.card-info p{font-size:12.5px;color:var(--muted);line-height:1.4}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.tag{font-size:10.5px;padding:4px 9px;border-radius:7px;background:var(--panel2);border:1px solid var(--line);color:var(--muted);font-weight:600}
-.tag.hot{color:var(--green2);border-color:rgba(47,209,122,.3);background:rgba(47,209,122,.07)}
-.card-actions{display:flex;flex-direction:column;gap:9px}
-.btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:14px;border-radius:13px;font-size:14.5px;font-weight:700;text-decoration:none;transition:transform .16s,box-shadow .16s,background .16s;border:1px solid transparent;cursor:pointer}
-.btn svg{width:18px;height:18px;flex-shrink:0}
-.btn:active{transform:scale(.975)}
-.btn-main{background:linear-gradient(180deg,var(--green2),var(--green));color:#04120a;border-color:rgba(255,255,255,.18);box-shadow:0 6px 18px var(--glow),inset 0 1px 0 rgba(255,255,255,.25)}
-.btn-main:hover{box-shadow:0 8px 26px rgba(47,209,122,.55);transform:translateY(-1px)}
-.btn-alt{background:var(--panel2);color:var(--txt);border-color:var(--line)}
-.btn-alt:hover{background:#1a2331;border-color:#2b3a4d;transform:translateY(-1px)}
-.buy{background:linear-gradient(180deg,#229ed9,#1a7aa8);color:#fff;border-color:rgba(255,255,255,.15);box-shadow:0 6px 18px rgba(34,158,217,.4);margin-top:6px}
-.buy:hover{box-shadow:0 8px 26px rgba(34,158,217,.6);transform:translateY(-1px)}
-footer{text-align:center;padding:32px 18px 40px;font-size:12.5px;color:var(--muted);line-height:1.7}
-footer .dev{font-weight:700;color:var(--txt);font-size:13.5px}
+.section-label{font-size:10px;font-weight:700;letter-spacing:2.5px;color:var(--dim);text-transform:uppercase;margin-bottom:12px;font-family:'SF Mono',monospace;display:flex;align-items:center;gap:10px}
+.section-label::after{content:'';flex:1;height:1px;background:var(--line)}
+.list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.item{border-bottom:1px solid var(--line);transition:background .15s}
+.item:hover{background:#080808}
+.item-head{display:flex;align-items:center;gap:14px;padding:16px 4px;cursor:pointer;user-select:none}
+.item-icon{width:48px;height:48px;object-fit:cover;background:var(--panel2);border:1px solid var(--line2);flex-shrink:0}
+.item-main{flex:1;min-width:0}
+.item-title{display:flex;align-items:baseline;gap:8px;margin-bottom:3px}
+.item-title h2{font-size:15px;font-weight:700;letter-spacing:-.2px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item-ver{font-size:9.5px;padding:2px 6px;background:transparent;color:var(--warn);border:1px solid #3d2e10;font-weight:700;flex-shrink:0;font-family:'SF Mono',monospace;letter-spacing:.5px}
+.item-sub{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:'SF Mono',monospace;letter-spacing:.1px}
+.item-plus{width:20px;height:20px;flex-shrink:0;color:var(--dim);transition:transform .25s,color .2s;position:relative}
+.item-plus::before,.item-plus::after{content:'';position:absolute;background:currentColor;top:50%;left:50%;transform:translate(-50%,-50%)}
+.item-plus::before{width:12px;height:1.5px}
+.item-plus::after{width:1.5px;height:12px;transition:opacity .25s}
+.item.open .item-plus::after{opacity:0}
+.item.open .item-plus{color:var(--green2);transform:rotate(180deg)}
+.item-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.item.open .item-body{max-height:600px}
+.item-body-inner{padding:0 4px 18px}
+.desc{font-size:12px;color:#999;line-height:1.75;margin-bottom:14px;font-family:'SF Mono',monospace;letter-spacing:.1px;padding-left:12px;border-left:2px solid var(--line2)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tag{font-size:10px;padding:4px 9px;background:transparent;border:1px solid var(--line2);color:var(--muted);font-weight:600;font-family:'SF Mono',monospace;letter-spacing:.5px}
+.tag.hot{color:var(--green2);border-color:var(--green2)}
+.ios-row{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);margin-bottom:14px;padding:9px 12px;background:#080808;border:1px solid var(--line);font-family:'SF Mono',monospace;letter-spacing:.3px}
+.ios-row svg{width:14px;height:14px;flex-shrink:0;color:var(--blue)}
+.ios-row b{color:#8ab8f7;font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px;font-size:13.5px;font-weight:700;text-decoration:none;transition:background .15s,border-color .15s,color .15s;border:1px solid;cursor:pointer;margin-bottom:8px;font-family:'SF Mono',monospace;letter-spacing:.5px}
+.btn:last-child{margin-bottom:0}
+.btn svg{width:16px;height:16px;flex-shrink:0}
+.btn-main{background:var(--green2);color:#000;border-color:var(--green2)}
+.btn-main:hover{background:var(--green)}
+.btn-alt{background:transparent;color:var(--txt);border-color:var(--line2)}
+.btn-alt:hover{background:var(--panel2);border-color:#3a3a3a}
+.btn-buy{background:transparent;color:#5bc0f0;border-color:rgba(34,158,217,.4)}
+.btn-buy:hover{background:rgba(34,158,217,.1);border-color:#229ed9}
+footer{text-align:center;padding:40px 16px 36px;font-size:11.5px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);margin-top:30px;font-family:'SF Mono',monospace}
+footer .dev{font-weight:700;color:var(--txt);font-size:12.5px;letter-spacing:.5px}
 footer .dev span{color:var(--green2)}
-footer .disclaimer{font-size:11px;color:#4d5a6d;margin-top:10px;max-width:440px;margin-left:auto;margin-right:auto;line-height:1.65}
-footer .buy-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:11px 20px;border-radius:11px;background:rgba(34,158,217,.1);color:#5bc0f0;border:1px solid rgba(34,158,217,.32);font-size:13px;font-weight:600;text-decoration:none;transition:background .15s}
-footer .buy-link:hover{background:rgba(34,158,217,.18)}
-.foot-line{width:44px;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:0 auto 18px}
-.modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(4,6,10,.85);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+footer .disclaimer{font-size:10px;color:var(--dim);margin-top:10px;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.8;letter-spacing:.2px}
+footer .buy-link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 20px;background:transparent;color:#5bc0f0;border:1px solid rgba(34,158,217,.4);font-size:11.5px;font-weight:600;text-decoration:none;transition:background .15s;letter-spacing:.5px}
+footer .buy-link:hover{background:rgba(34,158,217,.1)}
+.modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .modal.show{display:flex}
-.modal-box{background:linear-gradient(180deg,var(--panel),#0b1017);border:1px solid var(--line);border-radius:20px;max-width:430px;width:100%;padding:28px 26px;text-align:center;box-shadow:0 40px 80px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.04)}
-.modal-box .ad-tag{font-size:9.5px;letter-spacing:2.5px;color:#44505f;text-transform:uppercase;margin-bottom:16px;font-weight:700}
-.modal-box h2{font-size:18px;margin-bottom:10px;color:#fff;letter-spacing:-.2px}
-.modal-box p{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:22px}
-.modal-actions{display:flex;flex-direction:column;gap:10px}
-@media(min-width:520px){.grid{grid-template-columns:1fr 1fr}}
-@media(max-width:400px){.page-title h1{font-size:22px}.card-icon{width:60px;height:60px}.card-info h2{font-size:15.5px}}
+.modal-box{background:var(--panel);border:1px solid var(--line2);max-width:400px;width:100%;padding:28px 24px;text-align:center}
+.modal-box .ad-tag{font-size:9px;letter-spacing:3px;color:var(--dim);text-transform:uppercase;margin-bottom:16px;font-weight:700;font-family:'SF Mono',monospace}
+.modal-box h2{font-size:16px;margin-bottom:9px;color:#fff;letter-spacing:-.2px}
+.modal-box p{font-size:11.5px;color:var(--muted);line-height:1.7;margin-bottom:20px;font-family:'SF Mono',monospace}
+.modal-actions{display:flex;flex-direction:column;gap:8px}
+@media(max-width:400px){.page-head h1{font-size:24px}.item-icon{width:42px;height:42px}.item-title h2{font-size:14px}}
 </style>
 </head>
 <body>
@@ -89,27 +104,27 @@ Xem quảng cáo & tải
 <span class="badge">ONLINE</span>
 </div>
 
-<div class="page-title">
-<h1>Kho App iOS</h1>
-<p>Game mod & công cụ ký app · Cập nhật 14h mỗi ngày</p>
+<div class="page-head">
+<h1>Kho App <span>iOS</span></h1>
+<p>Game mod & công cụ ký app. Cập nhật 14h mỗi ngày.</p>
 </div>
 
 <div class="ad-slot">Quảng cáo</div>
 
 <div class="warn">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-<div class="warn-txt"><b>Lưu ý:</b> nếu không vô được app, quay lại web cài lại vì chứng chỉ free bị thu hồi sau <b>14–48 giờ</b>. Link cập nhật lúc <b>14h mỗi ngày</b>. Muốn mua chứng chỉ vĩnh viễn, bấm nút Telegram liên hệ hoặc truy cập <b>https://ngthanhdiem.github.io</b>.</div>
+<div class="warn-txt"><b>Lưu ý:</b> nếu không vô được app, quay lại web cài lại vì chứng chỉ free bị thu hồi sau <b>14–48 giờ</b>. Link cập nhật lúc <b>14h mỗi ngày</b>. Muốn mua chứng chỉ, bấm Telegram hoặc vào <b>https://ngthanhdiem.github.io</b>.</div>
 </div>
 
-<div class="grid" id="appGrid"></div>
+<div class="section-label">Danh sách app</div>
+<div class="list" id="appList"></div>
 
 <div class="ad-slot" id="container-f4776e436c1342e184268495c7a1c88c"></div>
 </div>
 
 <footer>
-<div class="foot-line"></div>
 <div class="dev">Dev: <span>Tran Khoa Diem</span></div>
-<div class="disclaimer">Trang này chỉ chia sẻ lại, không phải người làm ra app. Mọi bản quyền thuộc về tác giả gốc.</div>
+<div class="disclaimer">Kho IPA này chỉ chia sẻ lại từ nguồn khác, không phải người làm ra app. Không chịu trách nhiệm về bất kỳ vấn đề gì phát sinh. Mọi bản quyền thuộc về tác giả gốc.</div>
 <a class="buy-link" href="https://t.me/TranKhoaDiem" target="_blank" rel="noopener">Liên hệ mua chứng chỉ — Telegram @TranKhoaDiem</a>
 </footer>
 
@@ -127,27 +142,24 @@ function canOpenAd(){
   if(now - lastAdTime < AD_COOLDOWN) return false;
   return true;
 }
-
 function openAd(){
   if(!canOpenAd()) return;
   adOpenedCount++;
   lastAdTime = Date.now();
   try{ window.open(AD_URL,'_blank'); }catch(e){}
 }
-
 function closeModal(e){
   if(e) e.preventDefault();
   document.getElementById('adModal').classList.remove('show');
   return false;
 }
-
 function goLink(e, url){
   e.preventDefault();
+  e.stopPropagation();
   document.getElementById('adModal').classList.add('show');
   document.getElementById('modalGo').setAttribute('data-href', url);
   return false;
 }
-
 function goWithAd(e){
   e.preventDefault();
   var url = e.currentTarget.getAttribute('data-href');
@@ -156,9 +168,12 @@ function goWithAd(e){
   setTimeout(function(){ location.href = url; }, 500);
   return false;
 }
-
+function toggleItem(e){
+  var item = e.currentTarget.closest('.item');
+  item.classList.toggle('open');
+}
 function renderApps(){
-  var grid = document.getElementById('appGrid');
+  var list = document.getElementById('appList');
   var html = '';
   APPS.forEach(function(app){
     var tagsHtml = app.tags.map(function(t, i){
@@ -177,26 +192,33 @@ function renderApps(){
         'Tải file IPA</a>';
     }
     var buyBtn = '';
-    if(app.id === 'esign' || app.id === 'ksign'){
-      buyBtn = '<a class="btn buy" href="https://t.me/TranKhoaDiem" target="_blank" rel="noopener">' +
+    if(app.id === 'esign'){
+      buyBtn = '<a class="btn btn-buy" href="https://t.me/TranKhoaDiem" target="_blank" rel="noopener" onclick="event.stopPropagation()">' +
         '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>' +
         'Mua chứng chỉ — Telegram</a>';
     }
-    html += '<div class="card">' +
-      '<div class="card-head">' +
-        '<img class="card-icon" src="' + app.img + '" alt="' + app.name + '">' +
-        '<div class="card-info">' +
-          '<h2>' + app.name + '</h2>' +
-          '<p>' + app.sub + '</p>' +
-          '<div class="tags">' + tagsHtml + '</div>' +
+    html += '<div class="item">' +
+      '<div class="item-head" onclick="toggleItem(event)">' +
+        '<img class="item-icon" src="' + app.img + '" alt="' + app.name + '">' +
+        '<div class="item-main">' +
+          '<div class="item-title"><h2>' + app.name + '</h2><span class="item-ver">' + app.ver + '</span></div>' +
+          '<div class="item-sub">' + app.sub + '</div>' +
         '</div>' +
+        '<div class="item-plus"></div>' +
       '</div>' +
-      '<div class="card-actions">' + otaBtn + ipaBtn + buyBtn + '</div>' +
+      '<div class="item-body"><div class="item-body-inner">' +
+        '<div class="desc">' + app.desc + '</div>' +
+        '<div class="tags">' + tagsHtml + '</div>' +
+        '<div class="ios-row">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>' +
+          'Hỗ trợ <b>' + app.ios + '</b>' +
+        '</div>' +
+        otaBtn + ipaBtn + buyBtn +
+      '</div></div>' +
     '</div>';
   });
-  grid.innerHTML = html;
+  list.innerHTML = html;
 }
-
 renderApps();
 </script>
 </body>
