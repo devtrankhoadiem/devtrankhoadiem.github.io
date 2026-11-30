@@ -71,18 +71,6 @@ var APPS = [
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130232037044ef7e/cTtL3fJRYal8.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
-    {
-    id:"DLiPA",
-    name:"dlipa",
-    sub:"IPA, Hạ Phiên Bản",
-    desc:"Ứng dụng iOS giúp tải và hạ cấp file IPA trực tiếp.",
-    ios:"iOS 12.0 – 27.x",
-    ver:"v1.4",
-    img:"dlipa.png",
-    tags:["IPA","Download","ID APPLE"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202611301620407789fce/cizDDIRuGOwe.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
   {
     id:"dopamine",
     name:"Dopamine",
