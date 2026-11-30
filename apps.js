@@ -8,7 +8,7 @@ var APPS = [
     ver:"v1.0",
     img:"8ballpool.png",
     tags:["No Key","Auto Aim","Guide Line"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261129234303697bbb1/yxaF3OvlSl6f.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130122648409c733/dpOmWrdQjSeS.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
     {
