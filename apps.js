@@ -11,7 +11,7 @@ var APPS = [
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130122648409c733/dpOmWrdQjSeS.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
-    {
+  {
     id:"3105",
     name:"3105",
     sub:"Dev Tran Khoa Diem",
@@ -20,6 +20,18 @@ var APPS = [
     ver:"v1.0",
     img:"3105.png",
     tags:["Library","Caches","tmp"],
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130232037044ef7e/cTtL3fJRYal8.plist",
+    ipa:"https://ngthanhdiem.github.io"
+  },
+  {
+    id:"TikTok Gtok",
+    name:"TikTok Gtok",
+    sub:"Ecolab Inc",
+    desc:"Đặt ảnh bìa TikTok.",
+    ios:"iOS 36.0.1",
+    ver:"v1.0",
+    img:"tiktok.png",
+    tags:["TikTok","Ảnh Bìa","TKD"],
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130145902534aaa6/YZ1mDybQ1Css.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
