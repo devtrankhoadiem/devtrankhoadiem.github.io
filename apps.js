@@ -11,6 +11,18 @@ var APPS = [
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261129234303697bbb1/yxaF3OvlSl6f.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
+    {
+    id:"3105",
+    name:"3105",
+    sub:"Dev Tran Khoa Diem",
+    desc:"Công cụ quản lý, sao lưu và mod app iOS không jailbreak.",
+    ios:"iOS 17.0–17.7.x, iOS 18.0–18.7.1, iOS 26.0–26.6.1 và một số bản iOS 27 beta (24A5355q, 24A5370h, 24A5380h, 24A5390f)",
+    ver:"v1.0",
+    img:"3105.png",
+    tags:["Library","Caches","tmp"],
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130145902534aaa6/YZ1mDybQ1Css.plist",
+    ipa:"https://ngthanhdiem.github.io"
+  },
   {
     id:"lienquan",
     name:"Liên Quân Mobile",
