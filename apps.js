@@ -30,7 +30,7 @@ var APPS = [
     desc:"Đặt ảnh bìa TikTok.",
     ios:"iOS 36.0.1",
     ver:"v1.0",
-    img:"tiktok.png",
+    img:"tiktok.jpg",
     tags:["TikTok","Ảnh Bìa","TKD"],
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130145902534aaa6/YZ1mDybQ1Css.plist",
     ipa:"https://ngthanhdiem.github.io"
