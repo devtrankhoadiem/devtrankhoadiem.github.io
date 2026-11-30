@@ -60,6 +60,18 @@ var APPS = [
     ipa:"https://ngthanhdiem.github.io"
   },
     {
+    id:"FL Studio Mobile",
+    name:"FL Studio Mobile",
+    sub:"Music, Edit Music, No Key",
+    desc:"FL Studio Mobile Miễn Phí",
+    ios:"iOS 12.0 – 36.0.1",
+    ver:"v2.2.48",
+    img:"flstudio.png",
+    tags:["Music","Edit","No Key"],
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130175229170351e/61rPF0ySamF0.plist",
+    ipa:"https://ngthanhdiem.github.io"
+  },
+    {
     id:"DLiPA",
     name:"dlipa",
     sub:"IPA, Hạ Phiên Bản",
