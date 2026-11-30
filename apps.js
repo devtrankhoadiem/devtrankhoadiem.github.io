@@ -63,7 +63,7 @@ var APPS = [
     id:"TikTok Gtok",
     name:"TikTok Gtok",
     sub:"Ecolab Inc",
-    desc:"by Tran Khoa Diem",
+    desc:"by Dev Tran Khoa Diem",
     ios:"iOS 12.0 – 36.0.1",
     ver:"v2.2.48",
     img:"tiktok.png",
