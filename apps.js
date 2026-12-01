@@ -80,7 +80,7 @@ var APPS = [
     ver:"v2.1.7",
     img:"dopamine.png",
     tags:["Jailbreak","iOS"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130103700424d344/gs2uHHMRqGRl.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201112305897844c/Qy3dyvkoTjOy.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
