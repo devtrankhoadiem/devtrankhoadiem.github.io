@@ -56,7 +56,7 @@ var APPS = [
     ver:"v2.2.48",
     img:"shadowrocket.png",
     tags:["VPN","Proxy","Adblock"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130104523620fb24/bZQxiLFdTheH.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201115359136d5a7/WdkuXqPcSaeW.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
     {
@@ -129,18 +129,6 @@ var APPS = [
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
     ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130141032107263b/iwqGtR7XQBel.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
-  {
-    id:"messenger",
-    name:"Messenger++",
-    sub:"Messenger mod",
-    desc:"Messenger bản mod: chặn đã xem, ẩn đang nhập, tải ảnh/video, nhiều tính năng mở khóa.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v1.2",
-    img:"messenger.png",
-    tags:["No Key","Mod"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202611301412556272872/0QO7cZyYQSiW.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
