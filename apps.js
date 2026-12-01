@@ -152,7 +152,7 @@ var APPS = [
     ver:"v1.0",
     img:"clan.png",
     tags:["No Key","Mod"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130193432606a3e2/YhXrG5wrTLGq.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201121419390054a/GMg7CEQQuKiK.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
