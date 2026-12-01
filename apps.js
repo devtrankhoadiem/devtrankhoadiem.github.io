@@ -104,7 +104,7 @@ var APPS = [
     ver:"v1.5",
     img:"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd700'/><stop offset='1' stop-color='%23ff8c00'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='%23111'/><circle cx='50' cy='50' r='30' fill='url(%23g)'/><circle cx='50' cy='50' r='18' fill='%23111'/><text x='50' y='58' font-family='Arial' font-size='16' font-weight='bold' fill='%23ffd700' text-anchor='middle'>L</text></svg>",
     tags:["No Key","Gold Unlock"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130104839126d43a/Af1S6XFnR165.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612011118568695b73/OIpwk0HSvOBR.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
