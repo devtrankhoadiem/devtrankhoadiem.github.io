@@ -44,7 +44,7 @@ var APPS = [
     ver:"v2.1",
     img:"roblox.png",
     tags:["Executor","Script Hub"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130103614865ab5c/d97sXcX0RaiF.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201111213777c050/4TRLbBeQoeb4.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
