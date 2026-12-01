@@ -133,14 +133,14 @@ var APPS = [
   },
   {
     id:"facebook",
-    name:"Facebook++",
+    name:"Facebook X Glow",
     sub:"Facebook mod",
     desc:"Facebook bản mod: tải video, chặn quảng cáo, ẩn đã xem, nhiều tính năng mở khóa.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v1.4",
+    ios:"iOS 14.0 – 36.x",
+    ver:"v36.0.0",
     img:"facebook.png",
     tags:["No Key","Mod","No Ads"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/2026113014144959581a9/IvrY87JhRY2l.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/2026120111573049146de/2bQumjJBTLSU.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
