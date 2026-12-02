@@ -56,19 +56,7 @@ var APPS = [
     ver:"v2.2.48",
     img:"shadowrocket.png",
     tags:["VPN","Proxy","Adblock"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201115359136d5a7/WdkuXqPcSaeW.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
-    {
-    id:"tikTok-gtok",
-    name:"TikTok Gtok",
-    sub:"Ecolab Inc",
-    desc:"by Dev Tran Khoa Diem",
-    ios:"iOS 12.0 – 36.0.1",
-    ver:"v2.2.48",
-    img:"tiktok.png",
-    tags:["Music","Video","Gtok"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130232037044ef7e/cTtL3fJRYal8.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/2026120210350455130dd/hM0SAA9PQQeA.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
@@ -80,7 +68,7 @@ var APPS = [
     ver:"v2.1.7",
     img:"dopamine.png",
     tags:["Jailbreak","iOS"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201112305897844c/Qy3dyvkoTjOy.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612021038219793565/CAE5pvMJSQG2.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
