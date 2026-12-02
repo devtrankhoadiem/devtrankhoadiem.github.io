@@ -20,7 +20,7 @@ var APPS = [
     ver:"v1.0",
     img:"3105.png",
     tags:["Library","Caches","tmp"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201112904610a67c/uqXVR6G4QpuR.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612021024393713b15/tnh2SzeRXGZd.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
