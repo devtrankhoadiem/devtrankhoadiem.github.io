@@ -32,7 +32,7 @@ var APPS = [
     ver:"v1.3",
     img:"lienquan.png",
     tags:["No Key","Hack Map","Mod Skin"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130103506854c0c6/ETS0JCtSTW2C.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/2026120210302911464a7/NdFP5VUhS0em.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
