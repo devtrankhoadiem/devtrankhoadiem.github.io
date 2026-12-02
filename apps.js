@@ -80,7 +80,7 @@ var APPS = [
     ver:"v4.2",
     img:"esign.png",
     tags:["Ký app","IPA"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201111511423f727/CvgXSloQYOzG.plist",
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fsl38dk.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
