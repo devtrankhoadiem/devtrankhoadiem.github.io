@@ -44,8 +44,8 @@ var APPS = [
     ver:"v2.1",
     img:"roblox.png",
     tags:["Executor","Script Hub"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261202103240116192d/dZqqnM4UQu2q.plist",
-    ipa:"https://ngthanhdiem.github.io"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fcf0cne.plist",
+    ipa:"https://dl.ipas.cc/ipas/cf0cne.ipa"
   },
   {
     id:"shadowrocket",
