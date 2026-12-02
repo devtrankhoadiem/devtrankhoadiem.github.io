@@ -84,18 +84,6 @@ var APPS = [
     ipa:"https://ngthanhdiem.github.io"
   },
   {
-    id:"locket",
-    name:"Locket Gold",
-    sub:"Mở khóa tính năng Gold",
-    desc:"Mở khóa toàn bộ tính năng Gold của Locket Widget: không giới hạn widget, theme, hiệu ứng. Không cần key.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v1.5",
-    img:"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd700'/><stop offset='1' stop-color='%23ff8c00'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='%23111'/><circle cx='50' cy='50' r='30' fill='url(%23g)'/><circle cx='50' cy='50' r='18' fill='%23111'/><text x='50' y='58' font-family='Arial' font-size='16' font-weight='bold' fill='%23ffd700' text-anchor='middle'>L</text></svg>",
-    tags:["No Key","Gold Unlock"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612011118568695b73/OIpwk0HSvOBR.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
-  {
     id:"minecraft",
     name:"Minecraft",
     sub:"Bản mod cho iOS",
