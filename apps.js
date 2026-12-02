@@ -92,7 +92,7 @@ var APPS = [
     ver:"v1.21",
     img:"minecraft.png",
     tags:["No Key","Mod"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201113409308563c/121mqnogQweN.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612021104587939a05/MLZ5mEY5T6qh.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
