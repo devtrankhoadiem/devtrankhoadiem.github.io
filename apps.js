@@ -104,7 +104,7 @@ var APPS = [
     ver:"v19.0",
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261130141032107263b/iwqGtR7XQBel.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612021051522236efc/aN39XF1lRqW9.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
