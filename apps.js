@@ -128,7 +128,7 @@ var APPS = [
     ver:"v1.0",
     img:"blockblast.png",
     tags:["No Key","No Ads","Mod"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201113102571e36e/Zve7CXRTMW4e.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261202104856060bea8/ALphJvMUT32d.plist",
     ipa:"https://ngthanhdiem.github.io"
   }
 ];
