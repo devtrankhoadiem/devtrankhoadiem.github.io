@@ -20,8 +20,8 @@ var APPS = [
     ver:"v1.0",
     img:"3105.png",
     tags:["Library","Caches","tmp"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612021024393713b15/tnh2SzeRXGZd.plist",
-    ipa:"https://ngthanhdiem.github.io"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fs2pgxq.plist",
+    ipa:"https://dl.ipas.cc/ipas/s2pgxq.ipa"
   },
   {
     id:"lienquan",
