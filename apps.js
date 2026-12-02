@@ -121,26 +121,14 @@ var APPS = [
   },
   {
     id:"facebook",
-    name:"Facebook X Glow",
+    name:"Facebook X",
     sub:"Facebook mod",
     desc:"Facebook bản mod: tải video, chặn quảng cáo, ẩn đã xem, nhiều tính năng mở khóa.",
     ios:"iOS 14.0 – 36.x",
     ver:"v36.0.0",
     img:"facebook.png",
     tags:["No Key","Mod","No Ads"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/2026120111573049146de/2bQumjJBTLSU.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
-  {
-    id:"clan of clash",
-    name:"Clan Of Clash",
-    sub:"Nhiều Vàng, Ngọc",
-    desc:"Tác giả: Bố Là Trần Khoa Điềm.",
-    ios:"iOS 15.0 - 36.0.1",
-    ver:"v1.0",
-    img:"clan.png",
-    tags:["No Key","Mod"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261201121419390054a/GMg7CEQQuKiK.plist",
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261202104529916506b/iBEepULQxmcd.plist",
     ipa:"https://ngthanhdiem.github.io"
   },
   {
