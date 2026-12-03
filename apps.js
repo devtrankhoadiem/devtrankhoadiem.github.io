@@ -20,8 +20,8 @@ var APPS = [
     ver:"v1.0",
     img:"3105.png",
     tags:["Library","Caches","tmp"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fs2pgxq.plist",
-    ipa:"https://dl.ipas.cc/ipas/s2pgxq.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fce1wan.plist",
+    ipa:"https://dl.ipas.cc/ipas/ce1wan.ipa"
   },
   {
     id:"lienquan",
