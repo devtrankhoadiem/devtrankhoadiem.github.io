@@ -8,8 +8,8 @@ var APPS = [
     ver:"v1.0",
     img:"8ballpool.png",
     tags:["No Key","Auto Aim","Guide Line"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fjy4x53.plist",
-    ipa:"https://dl.ipas.cc/ipas/jy4x53.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fibeam6.plist",
+    ipa:"https://dl.ipas.cc/ipas/ibeam6.ipa"
   },
     {
     id:"3105",
@@ -44,8 +44,8 @@ var APPS = [
     ver:"v2.1",
     img:"roblox.png",
     tags:["Executor","Script Hub"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fcf0cne.plist",
-    ipa:"https://dl.ipas.cc/ipas/cf0cne.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fdd43l4.plist",
+    ipa:"https://dl.ipas.cc/ipas/dd43l4.ipa"
   },
   {
     id:"shadowrocket",
