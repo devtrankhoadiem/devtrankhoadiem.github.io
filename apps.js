@@ -104,8 +104,8 @@ var APPS = [
     ver:"v19.0",
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fjodh1j.plist",
-    ipa:"https://dl.ipas.cc/ipas/jodh1j.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fclm2yl.plist",
+    ipa:"https://dl.ipas.cc/ipas/clm2yl.ipa"
   },
   {
     id:"facebook",
