@@ -30,27 +30,32 @@
 body{font-family:'Inter',sans-serif;background:#0f1115;color:#e2e8f0;min-height:100vh;line-height:1.6;-webkit-font-smoothing:antialiased}
 .wrap{max-width:800px;margin:0 auto;padding:0 20px 60px}
 
-/* NAV - Đã bỏ khối vuông, dùng text mảnh */
+/* NAV */
 .nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #1e2430;margin-bottom:32px}
 .logo{font-size:18px;font-weight:700;color:#fff;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
 .logo-dot{width:8px;height:8px;border-radius:50%;background:#3b82f6;box-shadow:0 0 10px rgba(59,130,246,0.6)}
 .tg-btn{background:#1e2430;color:#3b82f6;font-size:13px;font-weight:600;padding:8px 16px;border-radius:8px;text-decoration:none;border:1px solid #2d3748;transition:all .2s}
 .tg-btn:hover{background:#2d3748;color:#60a5fa}
 
+/* HERO */
 .hero{margin-bottom:32px}
 .hero h1{font-size:32px;font-weight:800;letter-spacing:-.8px;margin-bottom:8px;color:#fff}
 .hero p{font-size:15px;color:#94a3b8}
 
+/* SEARCH */
 .search-wrap{position:relative;margin-bottom:24px}
 .search-input{width:100%;padding:14px 20px 14px 44px;background:#161b22;border:1px solid #2d3748;border-radius:10px;color:#fff;font-size:15px;outline:none;transition:all .2s;font-family:inherit}
 .search-input:focus{border-color:#3b82f6;box-shadow:0 0 0 3px rgba(59,130,246,0.2)}
 .search-icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#64748b}
 
+/* ADS */
 .ad-slot{min-height:60px;margin-bottom:24px;display:flex;align-items:center;justify-content:center;background:#161b22;border:1px solid #1e2430;border-radius:10px}
 
+/* WARN */
 .warn{background:#1e2430;border-left:4px solid #f59e0b;padding:16px;border-radius:0 8px 8px 0;font-size:13px;color:#94a3b8;margin-bottom:32px;display:flex;gap:12px}
 .warn b{color:#f59e0b}
 
+/* LIST */
 .list{display:flex;flex-direction:column;gap:12px}
 .app-card{background:#161b22;border:1px solid #1e2430;border-radius:12px;padding:16px;display:flex;align-items:center;gap:16px;cursor:pointer;transition:all .2s}
 .app-card:hover{border-color:#3b82f6;background:#1c2128;transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,0.2)}
@@ -59,21 +64,24 @@ body{font-family:'Inter',sans-serif;background:#0f1115;color:#e2e8f0;min-height:
 .app-title{font-size:16px;font-weight:600;color:#fff;margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .app-desc{font-size:13px;color:#94a3b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
+/* FOOTER */
 footer{padding:40px 0 0;text-align:center;border-top:1px solid #1e2430;margin-top:40px;font-size:13px;color:#64748b}
 footer .links{display:flex;justify-content:center;gap:16px;margin-top:16px}
 footer .links a{color:#3b82f6;text-decoration:none;font-weight:600}
 
+/* MODAL */
 .modal{position:fixed;inset:0;background:rgba(15,17,21,.85);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}
 .modal.show{display:flex}
-.modal-box{background:#161b22;border:1px solid #2d3748;border-radius:16px;width:100%;max-width:420px;padding:24px;animation:pop .2s;box-shadow:0 20px 40px rgba(0,0,0,0.4)}
+.modal-box{background:#161b22;border:1px solid #2d3748;border-radius:16px;width:100%;max-width:420px;padding:24px;animation:pop .2s;box-shadow:0 20px 40px rgba(0,0,0,0.4);text-align:center}
 @keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
 
-.m-head{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+/* DETAIL MODAL */
+.m-head{display:flex;align-items:center;gap:16px;margin-bottom:20px;text-align:left}
 .m-img{width:64px;height:64px;border-radius:12px;object-fit:cover;background:#0f1115}
 .m-title{font-size:22px;font-weight:700;color:#fff;margin-bottom:4px;letter-spacing:-.3px}
 .m-sub{font-size:14px;color:#94a3b8}
-.m-desc{font-size:14px;color:#cbd5e1;line-height:1.6;margin-bottom:24px;padding:16px;background:#0f1115;border-radius:10px;border:1px solid #1e2430}
-.m-ios{font-size:13px;color:#94a3b8;margin-bottom:24px}
+.m-desc{font-size:14px;color:#cbd5e1;line-height:1.6;margin-bottom:24px;padding:16px;background:#0f1115;border-radius:10px;border:1px solid #1e2430;text-align:left}
+.m-ios{font-size:13px;color:#94a3b8;margin-bottom:24px;text-align:left}
 .m-ios b{color:#fff}
 .m-btns{display:flex;flex-direction:column;gap:10px}
 .m-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;border:none;font-family:inherit;transition:all .2s}
@@ -84,6 +92,17 @@ footer .links a{color:#3b82f6;text-decoration:none;font-weight:600}
 .btn-buy{background:#10b981;color:#fff}
 .btn-buy:hover{background:#059669}
 .btn-close{background:transparent;color:#64748b;margin-top:8px}
+.btn-close:hover{color:#fff}
+
+/* LOADING MODAL */
+.loader-circle{width:60px;height:60px;border:4px solid #2d3748;border-top:4px solid #3b82f6;border-radius:50%;margin:0 auto 20px;animation:spin 1s linear infinite}
+@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+.loader-text{font-size:18px;font-weight:700;color:#fff;margin-bottom:8px}
+.loader-sub{font-size:14px;color:#94a3b8;margin-bottom:24px;line-height:1.5}
+
+/* PROGRESS BAR */
+.progress-wrap{width:100%;height:6px;background:#2d3748;border-radius:4px;overflow:hidden;margin-bottom:24px}
+.progress-bar{height:100%;background:#3b82f6;width:0%;transition:width 1s linear}
 
 .sr-only{display:none}
 @media(max-width:480px){
@@ -94,15 +113,21 @@ footer .links a{color:#3b82f6;text-decoration:none;font-weight:600}
 </head>
 <body>
 
+<!-- MODAL CHI TIẾT APP -->
 <div class="modal" id="appModal"><div class="modal-box" id="appModalContent"></div></div>
 
+<!-- MODAL CHỜ QUẢNG CÁO -->
 <div class="modal" id="dlModal">
-<div class="modal-box" style="text-align:center">
-<h2 style="font-size:20px;font-weight:700;margin-bottom:12px;color:#fff">Đã mở quảng cáo</h2>
-<p style="font-size:14px;color:#94a3b8;margin-bottom:24px">Vào tab mới để lấy link tải. Xong quay lại đây nhé.</p>
-<a class="m-btn btn-dl" href="https://t.me/trankhoadiem99er" target="_blank" style="margin-bottom:10px">Tham gia Telegram</a>
-<button class="m-btn btn-close" onclick="closeDl(event)">Bỏ qua</button>
-</div>
+  <div class="modal-box">
+    <div class="loader-circle" id="loaderIcon"></div>
+    <h2 class="loader-text" id="dlTitle">Đang kết nối quảng cáo...</h2>
+    <p class="loader-sub" id="dlDesc">Vui lòng đợi trong giây lát, hệ thống đang chuẩn bị link tải cho bạn.</p>
+    <div class="progress-wrap" id="progressWrap" style="display:none">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <a class="m-btn btn-dl" href="#" id="dlActionBtn" style="display:none" target="_blank">Tải App Ngay</a>
+    <button class="m-btn btn-close" onclick="closeDl(event)" style="margin-top:12px">Đóng</button>
+  </div>
 </div>
 
 <div class="wrap">
@@ -142,9 +167,29 @@ footer .links a{color:#3b82f6;text-decoration:none;font-weight:600}
 <script src="apps.js"></script>
 <script>
 var AD_URL='https://ardance.org/4/10a311b16b5cd04a2ecca536952327a5';
-function openAd(){try{var w=window.open(AD_URL,'_blank','noopener,noreferrer');if(!w){var a=document.createElement('a');a.href=AD_URL;a.target='_blank';a.rel='noopener noreferrer';document.body.appendChild(a);a.click();a.remove()}}catch(e){}}
-function closeDl(e){if(e)e.preventDefault();document.getElementById('dlModal').classList.remove('show')}
+var dlTargetUrl = '';
+var dlType = '';
+var dlTimer = null;
+
+function openAd(){
+  try{
+    var w = window.open(AD_URL,'_blank','noopener,noreferrer');
+    if(!w){
+      var a=document.createElement('a');
+      a.href=AD_URL; a.target='_blank'; a.rel='noopener noreferrer';
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+  }catch(e){}
+}
+
+function closeDl(e){
+  if(e)e.preventDefault();
+  document.getElementById('dlModal').classList.remove('show');
+  clearInterval(dlTimer);
+}
+
 function closeApp(e){if(e)e.preventDefault();document.getElementById('appModal').classList.remove('show')}
+
 function removeDiacritics(s){s=s.toLowerCase();s=s.replace(/à|á|ạ|ả|ã|â|ầ|ấ|ậ|ẩ|ẫ|ă|ằ|ắ|ặ|ẳ|ẵ/g,'a').replace(/è|é|ẹ|ẻ|ẽ|ê|ề|ế|ệ|ể|ễ/g,'e').replace(/ì|í|ị|ỉ|ĩ/g,'i').replace(/ò|ó|ọ|ỏ|õ|ô|ồ|ố|ộ|ổ|ỗ|ơ|ờ|ớ|ợ|ở|ỡ/g,'o').replace(/ù|ú|ụ|ủ|ũ|ư|ừ|ứ|ự|ử|ữ/g,'u').replace(/ỳ|ý|ỵ|ỷ|ỹ/g,'y').replace(/đ/g,'d');return s}
 function sanitizeText(t){if(!t)return '';return t.replace(/hack/gi,'đặc biệt').replace(/crack/gi,'đặc biệt').replace(/\bmod\b/gi,'tùy biến').replace(/mod skin/gi,'tùy biến skin').replace(/mod app/gi,'tùy biến app').replace(/mod game/gi,'tùy biến game').replace(/hack map/gi,'mở rộng bản đồ').replace(/hack đường/gi,'mở rộng đường').replace(/auto aim/gi,'tự động ngắm').replace(/hack\/mod/gi,'tùy biến')}
 function matchSearch(a,q){if(!q)return true;var s=removeDiacritics(q);return [removeDiacritics(a.name),removeDiacritics(a.sub||''),removeDiacritics(a.desc||''),removeDiacritics(a.id)].join(' ').indexOf(s)>=0}
@@ -152,8 +197,8 @@ function matchSearch(a,q){if(!q)return true;var s=removeDiacritics(q);return [re
 function openApp(id){
 var a=APPS.find(function(x){return x.id===id});if(!a)return;
 var sn=sanitizeText(a.name),ss=sanitizeText(a.sub),sd=sanitizeText(a.desc);
-var ota=a.ota?'<a class="m-btn btn-dl" href="#" onclick="return goLink(event, \''+a.ota+'\')">Cài đặt (OTA)</a>':'';
-var ipa=a.ipa?'<a class="m-btn btn-ipa" href="#" onclick="return goLink(event, \''+a.ipa+'\')">Tải file IPA</a>':'';
+var ota=a.ota?'<button class="m-btn btn-dl" onclick="startDownload(\'OTA\', \''+a.ota+'\')">Cài đặt (OTA)</button>':'';
+var ipa=a.ipa?'<button class="m-btn btn-ipa" onclick="startDownload(\'IPA\', \''+a.ipa+'\')">Tải file IPA</button>':'';
 var buy=a.id==='esign'?'<a class="m-btn btn-buy" href="https://t.me/TranKhoaDiem" target="_blank">Mua chứng chỉ</a>':'';
 
 document.getElementById('appModalContent').innerHTML=
@@ -167,13 +212,75 @@ document.getElementById('appModalContent').innerHTML=
 document.getElementById('appModal').classList.add('show');
 }
 
-function goLink(e,url){
-e.preventDefault();e.stopPropagation();
-document.getElementById('appModal').classList.remove('show');
-openAd();
-document.getElementById('dlModal').classList.add('show');
-setTimeout(function(){location.href=url},400);
-return false;
+// HÀM XỬ LÝ TẢI VÀ ĐẾM NGƯỢC 3 GIÂY
+function startDownload(type, url) {
+  document.getElementById('appModal').classList.remove('show');
+  dlTargetUrl = url;
+  dlType = type;
+  
+  // Mở quảng cáo tab mới
+  openAd();
+  
+  // Setup giao diện modal loading
+  var modal = document.getElementById('dlModal');
+  var title = document.getElementById('dlTitle');
+  var desc = document.getElementById('dlDesc');
+  var btn = document.getElementById('dlActionBtn');
+  var pWrap = document.getElementById('progressWrap');
+  var pBar = document.getElementById('progressBar');
+  var loader = document.getElementById('loaderIcon');
+  
+  modal.classList.add('show');
+  loader.style.display = 'block';
+  title.innerText = 'Đã mở quảng cáo!';
+  desc.innerText = 'Vui lòng quay lại tab này sau khi xem quảng cáo. Hệ thống đang chuẩn bị link tải cho bạn...';
+  btn.style.display = 'none';
+  pWrap.style.display = 'block';
+  
+  // Reset thanh tiến trình
+  pBar.style.transition = 'none';
+  pBar.style.width = '0%';
+  
+  // Chạy thanh tiến trình 3 giây
+  var timeLeft = 3;
+  setTimeout(function(){ 
+    pBar.style.transition = 'width 3s linear';
+    pBar.style.width = '100%'; 
+  }, 50);
+  
+  clearInterval(dlTimer);
+  dlTimer = setInterval(function() {
+    timeLeft--;
+    if(timeLeft <= 0) {
+      clearInterval(dlTimer);
+      loader.style.display = 'none';
+      pWrap.style.display = 'none';
+      
+      if (dlType === 'OTA') {
+        title.innerText = 'Sẵn sàng cài đặt!';
+        desc.innerText = 'Bấm nút bên dưới để tiến hành cài đặt ứng dụng qua OTA.';
+        btn.innerText = 'Cài Đặt Ngay';
+        btn.href = dlTargetUrl;
+        btn.target = '_self'; // Chuyển hướng tab hiện tại sang link OTA
+      } else {
+        title.innerText = 'Đang tải file...';
+        desc.innerText = 'File IPA của bạn sẽ tự động tải xuống trong giây lát.';
+        btn.innerText = 'Tải Lại (Nếu chưa thấy)';
+        btn.href = dlTargetUrl;
+        btn.target = '_blank';
+        
+        // Tự động kích hoạt tải file IPA
+        var a = document.createElement('a');
+        a.href = dlTargetUrl;
+        a.target = '_blank';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      }
+      
+      btn.style.display = 'flex';
+    }
+  }, 1000);
 }
 
 function render(){
