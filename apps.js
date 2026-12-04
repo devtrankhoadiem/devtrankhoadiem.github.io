@@ -8,7 +8,7 @@ var APPS = [
     ver:"v1.0",
     img:"8ballpool.png",
     tags:["No Key","Auto Aim","Guide Line"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fibeam6.plist",
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fug9fx2.plist",
     ipa:"https://dl.ipas.cc/ipas/ibeam6.ipa"
   },
     {
@@ -20,7 +20,7 @@ var APPS = [
     ver:"v1.0",
     img:"3105.png",
     tags:["Library","Caches","tmp"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fce1wan.plist",
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fw54crp.plist",
     ipa:"https://dl.ipas.cc/ipas/ce1wan.ipa"
   },
   {
@@ -44,7 +44,7 @@ var APPS = [
     ver:"v2.1",
     img:"roblox.png",
     tags:["Executor","Script Hub"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fdd43l4.plist",
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fr6ki7w.plist",
     ipa:"https://dl.ipas.cc/ipas/dd43l4.ipa"
   },
   {
@@ -56,7 +56,7 @@ var APPS = [
     ver:"v2.2.48",
     img:"shadowrocket.png",
     tags:["VPN","Proxy","Adblock"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fl9uiaz.plist",
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F8kox0m.plist",
     ipa:"https://dl.ipas.cc/ipas/l9uiaz.ipa"
   },
   {
@@ -104,20 +104,8 @@ var APPS = [
     ver:"v19.0",
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fclm2yl.plist",
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fo91363.plist",
     ipa:"https://dl.ipas.cc/ipas/clm2yl.ipa"
-  },
-  {
-    id:"facebook",
-    name:"Facebook X",
-    sub:"Facebook mod",
-    desc:"Facebook bản mod: tải video, chặn quảng cáo, ẩn đã xem, nhiều tính năng mở khóa.",
-    ios:"iOS 14.0 – 36.x",
-    ver:"v36.0.0",
-    img:"facebook.png",
-    tags:["No Key","Mod","No Ads"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261202104529916506b/iBEepULQxmcd.plist",
-    ipa:"https://ngthanhdiem.github.io"
   },
   {
     id:"blockblast",
