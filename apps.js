@@ -9,7 +9,7 @@ var APPS = [
     img:"8ballpool.png",
     tags:["No Key","Auto Aim","Guide Line"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fug9fx2.plist",
-    ipa:"https://dl.ipas.cc/ipas/ibeam6.ipa"
+    ipa:"https://dl.ipas.cc/ipas/ug9fx2.ipa"
   },
     {
     id:"3105",
@@ -21,7 +21,7 @@ var APPS = [
     img:"3105.png",
     tags:["Library","Caches","tmp"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fw54crp.plist",
-    ipa:"https://dl.ipas.cc/ipas/ce1wan.ipa"
+    ipa:"https://dl.ipas.cc/ipas/w54crp.ipa"
   },
   {
     id:"lienquan",
@@ -45,7 +45,7 @@ var APPS = [
     img:"roblox.png",
     tags:["Executor","Script Hub"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fr6ki7w.plist",
-    ipa:"https://dl.ipas.cc/ipas/dd43l4.ipa"
+    ipa:"https://dl.ipas.cc/ipas/r6ki7w.ipa"
   },
   {
     id:"shadowrocket",
@@ -57,7 +57,7 @@ var APPS = [
     img:"shadowrocket.png",
     tags:["VPN","Proxy","Adblock"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F8kox0m.plist",
-    ipa:"https://dl.ipas.cc/ipas/l9uiaz.ipa"
+    ipa:"https://dl.ipas.cc/ipas/8kox0m.ipa"
   },
   {
     id:"dopamine",
@@ -105,7 +105,7 @@ var APPS = [
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fo91363.plist",
-    ipa:"https://dl.ipas.cc/ipas/clm2yl.ipa"
+    ipa:"https://dl.ipas.cc/ipas/o91363.ipa"
   },
   {
     id:"blockblast",
