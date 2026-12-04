@@ -56,8 +56,8 @@ var APPS = [
     ver:"v2.2.48",
     img:"shadowrocket.png",
     tags:["VPN","Proxy","Adblock"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F8kox0m.plist",
-    ipa:"https://dl.ipas.cc/ipas/8kox0m.ipa"
+    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261204200027561cc5f/5u3FRKJxRNCT.plist",
+    ipa:"https://bot.ipasign.cc/dl/20261204200027561cc5f/signed_5u3FRKJxRNCT.ipa"
   },
   {
     id:"dopamine",
