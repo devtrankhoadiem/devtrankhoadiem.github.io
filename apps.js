@@ -24,18 +24,6 @@ var APPS = [
     ipa:"https://dl.ipas.cc/ipas/ushiy0.ipa"
   },
   {
-    id:"lienquan",
-    name:"Liên Quân Mobile",
-    sub:"Hack map, mod skin",
-    desc:"Mod hiển thị toàn bộ bản đồ, mod skin tướng. Không cần key, cài là dùng.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v1.3",
-    img:"lienquan.png",
-    tags:["No Key","Hack Map","Mod Skin"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/2026120210302911464a7/NdFP5VUhS0em.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
-  {
     id:"roblox",
     name:"Roblox Delta X",
     sub:"Executor cho Roblox",
