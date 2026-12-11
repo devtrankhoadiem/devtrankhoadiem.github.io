@@ -8,8 +8,8 @@ var APPS = [
     ver:"v1.0",
     img:"8ballpool.png",
     tags:["No Key","Auto Aim","Guide Line"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fn1n73x.plist",
-    ipa:"https://dl.ipas.cc/ipas/n1n73x.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F05ykuk.plist",
+    ipa:"https://dl.ipas.cc/ipas/05ykuk.ipa"
   },
     {
     id:"3105",
@@ -32,8 +32,8 @@ var APPS = [
     ver:"v2.1",
     img:"roblox.png",
     tags:["Executor","Script Hub"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F774a93.plist",
-    ipa:"https://dl.ipas.cc/ipas/774a93.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fuom7a1.plist",
+    ipa:"https://dl.ipas.cc/ipas/uom7a1.ipa"
   },
   {
     id:"shadowrocket",
@@ -44,8 +44,8 @@ var APPS = [
     ver:"v2.2.48",
     img:"shadowrocket.png",
     tags:["VPN","Proxy","Adblock"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fwn0317.plist",
-    ipa:"https://dl.ipas.cc/ipas/wn0317.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fith63f.plist",
+    ipa:"https://dl.ipas.cc/ipas/ith63f.ipa"
   },
   {
     id:"dopamine",
@@ -56,8 +56,8 @@ var APPS = [
     ver:"v2.1.7",
     img:"dopamine.png",
     tags:["Jailbreak","iOS"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fvd12lu.plist",
-    ipa:"https://dl.ipas.cc/ipas/vd12lu.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fwtwzjm.plist",
+    ipa:"https://dl.ipas.cc/ipas/wtwzjm.ipa"
   },
   {
     id:"esign",
@@ -92,8 +92,8 @@ var APPS = [
     ver:"v19.0",
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F0jvhuy.plist",
-    ipa:"https://dl.ipas.cc/ipas/0jvhuy.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fe6mufp.plist",
+    ipa:"https://dl.ipas.cc/ipas/e6mufp.ipa"
   },
   {
     id:"blockblast",
