@@ -68,8 +68,8 @@ var APPS = [
     ver:"v4.2",
     img:"esign.png",
     tags:["Ký app","IPA"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fv3dut0.plist",
-    ipa:"https://dl.ipas.cc/ipas/v3dut0.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fw6u5ox.plist",
+    ipa:"https://dl.ipas.cc/ipas/w6u5ox.ipa"
   },
   {
     id:"minecraft",
