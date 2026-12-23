@@ -33,73 +33,9 @@
 {"@type":"Question","name":"Chứng chỉ free bị thu hồi thì làm sao?","acceptedAnswer":{"@type":"Answer","text":"Chứng chỉ free bị thu hồi ngẫu nhiên, khi app không mở được bạn quay lại cài đặt lại. Cần chứng chỉ ổn định thì liên hệ Telegram của Trần Khoa Điềm."}}
 ]}]}
 </script>
-<!-- Quảng cáo chạy trong iframe cách ly: không thể điều hướng trang chính, chỉ mở sang tab mới -->
-<script>
-(function(){
-  var AD_SCRIPTS=[
-    'https://accountut.com/1/1583cb5f9f57a68feec889d09cd3afca',
-    'https://bellnewyork.org/14/b2d47018c414871ceb3368fd3d68cebd',
-    'https://bellnewyork.org/21/f4776e436c1342e184268495c7a1c88c'
-  ];
-  var AD_HOSTS=['ardance.org','accountut.com','bellnewyork.org'];
-  function hostOf(u){try{return new URL(u,location.href).hostname.replace(/^www\./,'')}catch(e){return ''}}
-  function isAdHost(u){var h=hostOf(u);if(!h)return false;for(var i=0;i<AD_HOSTS.length;i++){var d=AD_HOSTS[i];if(h===d||h.slice(-(d.length+1))==='.'+d)return true}return false}
-  function openNewTab(u){try{var w=window.open(u,'_blank');if(w){try{w.opener=null}catch(e){}}else{var a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('data-ad-open','1');document.body.appendChild(a);a.click();a.remove()}}catch(e){}}
-
-  /* 1) Mỗi script quảng cáo nằm trong iframe sandbox: chặn điều hướng trang chính, chỉ được mở tab mới */
-  function mountAd(src){
-    var f=document.createElement('iframe');
-    f.setAttribute('sandbox','allow-scripts');
-    f.setAttribute('aria-hidden','true');
-    f.setAttribute('tabindex','-1');
-    f.setAttribute('data-ad-frame','1');
-    f.style.cssText='position:fixed;left:-9999px;top:-9999px;width:320px;height:60px;border:0;opacity:0;pointer-events:none;z-index:-1;';
-    f.srcdoc='<!doctype html><meta charset="utf-8"><body style="margin:0;background:transparent">'+
-      '<scr'+'ipt>var __p=0,__o=window.open;window.open=function(u,n,ft){if(__p>=1)return null;__p++;try{return __o.call(window,u,"_blank",ft||"noopener,noreferrer")}catch(e){return null}};<\/scr'+'ipt>'+
-      '<scr'+'ipt src="'+src+'"><\/scr'+'ipt></body>';
-    document.body.appendChild(f);
-  }
-
-  /* 2) window.open luôn mở tab mới, không bao giờ thay trang hiện tại */
-  var nativeOpen=window.open;
-  window.open=function(url,name,features){
-    if(!name||name==='_self'||name==='_top'||name==='_parent')name='_blank';
-    try{
-      var w=nativeOpen.call(window,url,name,features||'width=1024,height=720');
-      try{if(w)w.opener=null}catch(e){}
-      return w;
-    }catch(e){return null}
-  };
-
-  /* 3) Bấm link ra ngoài -> mở tab mới; link quảng cáo tuyệt đối không điều hướng tab hiện tại */
-  document.addEventListener('click',function(e){
-    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
-    if(!a)return;
-    var href=a.getAttribute('href')||'';
-    if(!/^https?:\/\//i.test(href))return;
-    var external=hostOf(href)!==location.hostname;
-    if(a.getAttribute('data-ad-open'))return;
-    if(isAdHost(href)||(external&&a.target!=='_blank')){
-      e.preventDefault();
-      openNewTab(href);
-    }
-  },true);
-
-  /* 4) Trang web (Chrome/Android) chặn cứng mọi điều hướng sang domain quảng cáo */
-  if(window.navigation&&window.navigation.addEventListener){
-    window.navigation.addEventListener('navigate',function(e){
-      try{
-        if(e.hashChange||e.downloadRequest||e.formData)return;
-        var u=e.destination&&e.destination.url;
-        if(u&&isAdHost(u)&&e.cancelable){e.preventDefault();openNewTab(u)}
-      }catch(err){}
-    });
-  }
-
-  function boot(){AD_SCRIPTS.forEach(function(u){try{mountAd(u)}catch(e){}})}
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
-})();
-</script>
+<script data-cfasync="false" src="https://accountut.com/1/1583cb5f9f57a68feec889d09cd3afca"></script>
+<script data-cfasync="false" src="https://bellnewyork.org/14/b2d47018c414871ceb3368fd3d68cebd"></script>
+<script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/f4776e436c1342e184268495c7a1c88c"></script>
 <style>
 :root{
   --ink:#2B1B0E; --paper:#F7EFDD; --cream:#F8F1E3; --sand:#EBDDBF; --card:#FFF9EC;
@@ -499,26 +435,16 @@ var dlTargetUrl = '';
 var dlType = '';
 var dlTimer = null;
 
-var lastAdOpen = 0;
 function openAd(){
-  if(Date.now() - lastAdOpen < 4000) return;
-  lastAdOpen = Date.now();
   try{
-    var w = window.open(AD_URL,'_blank');
-    if(w){ try{w.opener=null}catch(e){} }else{
+    var w = window.open(AD_URL,'_blank','noopener,noreferrer');
+    if(!w){
       var a=document.createElement('a');
-      a.href=AD_URL; a.target='_blank'; a.rel='noopener noreferrer'; a.setAttribute('data-ad-open','1');
+      a.href=AD_URL; a.target='_blank'; a.rel='noopener noreferrer';
       document.body.appendChild(a); a.click(); a.remove();
     }
   }catch(e){}
 }
-/* Quảng cáo popunder: chỉ mở ở TAB MỚI ở lần bấm đầu tiên, trang hiện tại không bị chuyển đi */
-var popDone = false;
-document.addEventListener('click',function(){
-  if(popDone)return;
-  popDone = true;
-  openAd();
-},true);
 function closeDl(e){
   if(e)e.preventDefault();
   document.getElementById('dlModal').classList.remove('show');
