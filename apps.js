@@ -56,8 +56,8 @@ var APPS = [
     ver:"v4.2",
     img:"esign.png",
     tags:["Ký app","IPA"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fmsbsed.plist",
-    ipa:"https://dl.ipas.cc/ipas/msbsed.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fa8au0k.plist",
+    ipa:"https://dl.ipas.cc/ipas/a8au0k.ipa"
   },
   {
     id:"youtube",
