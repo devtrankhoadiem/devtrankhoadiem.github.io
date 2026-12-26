@@ -44,7 +44,7 @@ var APPS = [
     ver:"v2.1.7",
     img:"dopamine.png",
     tags:["Jailbreak","iOS"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fwtwzjm.plist",
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fhvywwe.plist",
     ipa:"https://dl.ipas.cc/ipas/wtwzjm.ipa"
   },
   {
@@ -57,7 +57,7 @@ var APPS = [
     img:"esign.png",
     tags:["Ký app","IPA"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fa8au0k.plist",
-    ipa:"https://dl.ipas.cc/ipas/a8au0k.ipa"
+    ipa:"https://dl.ipas.cc/ipas/hvywwe.ipa"
   },
   {
     id:"youtube",
