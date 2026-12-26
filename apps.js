@@ -1,15 +1,15 @@
 var APPS = [
   {
-    id:"8ball",
-    name:"8 Ball Pool",
-    sub:"Hack đường kẻ, tự động bắn",
-    desc:"Mod hiển thị đường ngắm, đường kẻ bàn bi-a và tự động bắn khi vào lượt. Không cần key, cài là dùng.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v1.0",
-    img:"8ballpool.png",
-    tags:["No Key","Auto Aim","Guide Line"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F05ykuk.plist",
-    ipa:"https://dl.ipas.cc/ipas/05ykuk.ipa"
+    id:"zalo",
+    name:"Zalo Premium",
+    sub:"Chống thu hồi tin nhắn, ảnh, video, tin thoại",
+    desc:"Tải ảnh, video, Story và Zalo Video",
+    ios:"iOS 12.0 – 27.3",
+    ver:"v5.0",
+    img:"zalo.png",
+    tags:["Premium","Tweak","Dylib"],
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Ftly63o.plist",
+    ipa:"https://dl.ipas.cc/ipas/tly63o.ipa"
   },
     {
     id:"3105",
