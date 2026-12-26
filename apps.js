@@ -69,6 +69,6 @@ var APPS = [
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F9t3d0c.plist",
-    ipa:"https://ipas.cc/api/apps/track-download"
+    ipa:"https://dl.ipas.cc/ipas/9t3d0c.ipa"
   }
 ];
