@@ -68,7 +68,7 @@ var APPS = [
     ver:"v19.0",
     img:"youtube.png",
     tags:["No Key","No Ads","Premium"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fe6mufp.plist",
-    ipa:"https://dl.ipas.cc/ipas/e6mufp.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F9t3d0c.plist",
+    ipa:"https://ipas.cc/api/apps/track-download"
   }
 ];
