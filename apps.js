@@ -20,20 +20,8 @@ var APPS = [
     ver:"v1.0",
     img:"3105.png",
     tags:["Library","Caches","tmp"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2F6dzy2o.plist",
-    ipa:"https://dl.ipas.cc/ipas/6dzy2o.ipa"
-  },
-  {
-    id:"roblox",
-    name:"Roblox Delta X",
-    sub:"Executor cho Roblox",
-    desc:"Chạy script, hub, executor cho Roblox. Hỗ trợ hầu hết script phổ biến hiện nay.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v2.1",
-    img:"roblox.png",
-    tags:["Executor","Script Hub"],
-    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fuom7a1.plist",
-    ipa:"https://dl.ipas.cc/ipas/uom7a1.ipa"
+    ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fu8qgt7.plist",
+    ipa:"https://dl.ipas.cc/ipas/u8qgt7.ipa"
   },
   {
     id:"shadowrocket",
@@ -52,7 +40,7 @@ var APPS = [
     name:"Dopamine",
     sub:"Jailbreak cho iOS",
     desc:"Công cụ jailbreak máy iOS, hỗ trợ các bản iOS cũ. Đọc kỹ yêu cầu phiên bản trước khi cài.",
-    ios:"iOS 15.0 – 16.6.1",
+    ios:"iOS 15.0 – 26",
     ver:"v2.1.7",
     img:"dopamine.png",
     tags:["Jailbreak","iOS"],
@@ -72,18 +60,6 @@ var APPS = [
     ipa:"https://dl.ipas.cc/ipas/msbsed.ipa"
   },
   {
-    id:"minecraft",
-    name:"Minecraft",
-    sub:"Bản mod cho iOS",
-    desc:"Minecraft bản mod, mở khóa tính năng, cài trực tiếp qua OTA. Không cần key.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v1.21",
-    img:"minecraft.png",
-    tags:["No Key","Mod"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/202612021104587939a05/MLZ5mEY5T6qh.plist",
-    ipa:"https://ngthanhdiem.github.io"
-  },
-  {
     id:"youtube",
     name:"YouTube Premium",
     sub:"Mở khóa tính năng Premium",
@@ -94,17 +70,5 @@ var APPS = [
     tags:["No Key","No Ads","Premium"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fe6mufp.plist",
     ipa:"https://dl.ipas.cc/ipas/e6mufp.ipa"
-  },
-  {
-    id:"blockblast",
-    name:"Block Blast",
-    sub:"Bản mod cho iOS",
-    desc:"Block Blast bản mod: mở khóa tính năng, không quảng cáo, cài trực tiếp qua OTA. Không cần key.",
-    ios:"iOS 14.0 – 18.x",
-    ver:"v1.0",
-    img:"blockblast.png",
-    tags:["No Key","No Ads","Mod"],
-    ota:"itms-services://?action=download-manifest&url=https://bot.ipasign.cc/dl/20261202104856060bea8/ALphJvMUT32d.plist",
-    ipa:"https://ngthanhdiem.github.io"
   }
 ];
