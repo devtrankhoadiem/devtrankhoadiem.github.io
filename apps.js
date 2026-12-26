@@ -45,7 +45,7 @@ var APPS = [
     img:"dopamine.png",
     tags:["Jailbreak","iOS"],
     ota:"itms-services://?action=download-manifest&url=https%3A%2F%2Fdl.ipas.cc%2Fplists%2Fhvywwe.plist",
-    ipa:"https://dl.ipas.cc/ipas/wtwzjm.ipa"
+    ipa:"https://dl.ipas.cc/ipas/hvywwe.ipa"
   },
   {
     id:"esign",
